@@ -4,6 +4,8 @@
 
 Φωτογραφίζω γάμους και γάμους σε προορισμό (destination). Επειδή έχω και μηχανικό υπόβαθρο, φτιάχνω τα εργαλεία που μου λείπουν στη δουλειά: από την ασφαλή αντιγραφή των καρτών μέχρι την αυτόματη διαλογή φωτογραφιών. Φτιάχνω και υλικό για να μαθαίνουν οι άλλοι φωτογραφία.
 
+🌐 **[kpolitsis.photography](https://www.kpolitsis.photography/)**
+
 ## Έργα
 
 ### 📷 [Lumina: Η Ιστορία & η Τέχνη της Φωτογραφίας](https://github.com/kpolic11/Lumina)
@@ -38,3 +40,5 @@ I photograph weddings and destination weddings. With an engineering background, 
 - **[Lumina](https://github.com/kpolic11/Lumina)**: a bilingual photography school and history ([live](https://kpolic11.github.io/Lumina/))
 - **scoyDATA**: a verified card-offload, viewer and tethering app for macOS
 - a local model that learns how a photographer culls a wedding.
+
+🌐 Portfolio: **[kpolitsis.photography](https://www.kpolitsis.photography/)**
